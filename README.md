@@ -61,14 +61,19 @@ UrbanCare/
 
 Membre	Module	Responsabilités
 Membre 1
+
 	membre1_auth	Inscription, connexion, gestion des sessions et édition du profil utilisateur
 Membre 2
+
 	membre2_signalements	Déclaration d'incidents, upload de photos, modification et suivi (mes_signalements)
 Membre 3
+
 	membre3_carte	Affichage cartographique des signalements et filtrage multicritère
 Membre 4
+
 	membre4_agent	Espace agent, traitement des dossiers, commentaires et affectation aux services
 Membre 5
+
 	membre5_admin	Tableau de bord analytique, gestion des utilisateurs et administration des services
 
 
