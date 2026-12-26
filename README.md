@@ -13,27 +13,34 @@ UrbanCare est une application web collaborative permettant aux citoyens de signa
 🏗️ Architecture du Projet
 
 Le projet suit une architecture modulaire découpée par fonctionnalités (membres/), appuyée par un noyau commun (shared/ et pages racines) :
-Show Code
+
 UrbanCare/
+
 ├── assets/                 # Ressources globales (CSS, JS)
+
 ├── database/
-│   └── urbancare.sql       # Script de création de la base de données
+   └── urbancare.sql       # Script de création de la base de données
+
 ├── includes/               # En-tête, pied de page et fonctions globales
+
 ├── membres/
-│   ├── membre1_auth/           # Authentification, inscription et gestion de profil
-│   ├── membre2_signalements/   # Création, modification et suivi des signalements
-│   ├── membre3_carte/          # Carte interactive et filtres des incidents
-│   ├── membre4_agent/          # Traitement des incidents, commentaires et affectation
-│   └── membre5_admin/          # Dashboard, statistiques, gestion utilisateurs et services
+   ├── membre1_auth/           # Authentification, inscription et gestion de profil
+   ├── membre2_signalements/   # Création, modification et suivi des signalements
+   ├── membre3_carte/          # Carte interactive et filtres des incidents
+   ├── membre4_agent/          # Traitement des incidents, commentaires et affectation
+   └── membre5_admin/          # Dashboard, statistiques, gestion utilisateurs et services
+
 ├── shared/
-│   ├── assets/             # Styles et scripts partagés entre modules
-│   ├── config/
-│   │   └── database.php    # Configuration de la connexion PDO
-│   ├── includes/           # Composants UI et utilitaires communs
-│   └── notifications/      # Système d'envoi et d'affichage des notifications
+   ├── assets/             # Styles et scripts partagés entre modules
+   ├── config/
+      └── database.php    # Configuration de la connexion PDO
+   ├── includes/           # Composants UI et utilitaires communs
+   └── notifications/      # Système d'envoi et d'affichage des notifications
+   
 ├── uploads/
-│   ├── signalements/       # Photos des incidents déclarés
-│   └── resolutions/        # Photos des interventions terminées
+   ├── signalements/       # Photos des incidents déclarés
+   └── resolutions/        # Photos des interventions terminées
+   
 └── *.php                   # Points d'entrée principaux (index, login, carte, admin, etc.)
 
 
