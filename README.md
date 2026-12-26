@@ -20,7 +20,7 @@ UrbanCare/
 
 ├── database/
 
-   └── urbancare.sql       # Script de création de la base de données
+  └── urbancare.sql       # Script de création de la base de données
 
 ├── includes/               # En-tête, pied de page et fonctions globales
 
