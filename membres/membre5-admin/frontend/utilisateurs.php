@@ -1,0 +1,6 @@
+<?php
+require_once __DIR__.'/../../../shared/config/database.php';require_once __DIR__.'/../../../shared/includes/functions.php';require_role(['admin']);
+$rows=$pdo->query("SELECT id,nom,email,role,actif,created_at FROM utilisateurs ORDER BY created_at DESC")->fetchAll();$pageTitle='Utilisateurs';require __DIR__.'/../../../shared/includes/header.php'; ?>
+<h1>Gestion des utilisateurs</h1><div class="table-wrap"><table><tr><th>Nom</th><th>Email</th><th>Rôle</th><th>État</th><th>Modifier</th></tr>
+<?php foreach($rows as $r): ?><tr><td><?= e($r['nom']) ?></td><td><?= e($r['email']) ?></td><td><?= e($r['role']) ?></td><td><?= $r['actif']?'Actif':'Désactivé' ?></td><td><form class="inline-form" method="post" action="../backend/gerer_utilisateurs.php"><input type="hidden" name="csrf" value="<?= e(csrf_token()) ?>"><input type="hidden" name="id" value="<?= (int)$r['id'] ?>"><select name="role"><?php foreach(['declarant','agent','admin'] as $role): ?><option <?= $r['role']===$role?'selected':'' ?>><?= $role ?></option><?php endforeach; ?></select><label><input style="width:auto" type="checkbox" name="actif" value="1" <?= $r['actif']?'checked':'' ?>> Actif</label><button>Enregistrer</button></form></td></tr><?php endforeach; ?></table></div>
+<?php require __DIR__.'/../../../shared/includes/footer.php'; ?>
