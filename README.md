@@ -16,7 +16,7 @@ Le projet suit une architecture modulaire découpée par fonctionnalités (membr
 
 UrbanCare/
     
-	├── assets/                 # Ressources globales (CSS, JS)
+├── assets/                 # Ressources globales (CSS, JS)
 
 ├── database/
 
