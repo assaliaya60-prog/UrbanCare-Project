@@ -15,8 +15,7 @@ UrbanCare est une application web collaborative permettant aux citoyens de signa
 Le projet suit une architecture modulaire découpée par fonctionnalités (membres/), appuyée par un noyau commun (shared/ et pages racines) :
 
 UrbanCare/
-
-├── assets/                 # Ressources globales (CSS, JS)
+    ├── assets/                 # Ressources globales (CSS, JS)
 
 ├── database/
 
